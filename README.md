@@ -125,7 +125,7 @@ Both workflows run on `windows-latest`.
 
 ## Developer Credits
 
-Developed by **Muhammad Sufiyan Aasim** (Lead Developer, UI Designer & System Architect).
+Developed by **Muhammad Sufiyan Aasim** (Software Engineer, UI Designer & System Architect).
 - **Email**: [sufiyanaasim@outlook.com](mailto:sufiyanaasim@outlook.com)
 - **GitHub**: [msufiyanpk](https://github.com/msufiyanpk)
 
