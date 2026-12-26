@@ -38,10 +38,10 @@ New-Item -ItemType Directory -Path $stageDir | Out-Null
 Write-Host "Copying files to staging directory..." -ForegroundColor Blue
 $filesToCopy = @(
     "$releaseBinDir\Metro Navigation System.exe",
-    "$releaseBinDir\Metro Navigation System.exe.config",
-    "$releaseBinDir\System.Formats.Nrbf.dll",
-    "$releaseBinDir\System.Resources.Extensions.dll"
+    "$releaseBinDir\Metro Navigation System.exe.config"
 )
+# Include every DLL from the build output, the app needs all of them at runtime
+$filesToCopy += (Get-ChildItem -Path $releaseBinDir -Filter "*.dll").FullName
 
 foreach ($file in $filesToCopy) {
     if (Test-Path $file) {
